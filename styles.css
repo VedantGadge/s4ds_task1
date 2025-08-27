@@ -2,7 +2,7 @@
 body {
   font-family: Arial, sans-serif;
   margin: 0;
-  padding: 0;
+  padding: 20px;  /*smaller padding*/
   background: #fff;
   color: #333;
 }
@@ -11,7 +11,7 @@ body {
   list-style: none;
   display: flex;
   gap: 20px;
-  background: #444;
+  background: #bcafaf;
   padding: 10px;
 }
 .navbar li {
@@ -27,14 +27,19 @@ body {
 
 .products {
   display: flex;
+  flex-wrap: wrap; /*items will wrap on smaller screens*/
   gap: 10px;
-}
-.card {
-  border: 1px solid #ccc;
-  padding: 10px;
-  max-height: 10rem;
+  justify-content: center; /*items will stay centered*/
 }
 
+.card {
+  justify-content: center; /*vertically center text inside card*/
+  border: 1px solid #ccc;
+  align-items: center;     /*horizontally centre the same*/
+  text-align: center;      /*text center*/
+  padding: 80px;           /*cus it looked better*/
+  max-height: 10rem;
+}
 
 .products .card img {
   width: 120px;
@@ -46,7 +51,7 @@ body {
 
 
 footer {
-  position: absolute;
+  position: relative; /*was fixed (absolute) at first*/
   bottom: 0;
   width: 100%;
   background: #222;
@@ -60,4 +65,10 @@ input, textarea {
   display: block;
   margin: 10px 0;
   padding: 8px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;                  /* remove default outline */
+  border: 2px solid #000000;      /* blue border */
 }
