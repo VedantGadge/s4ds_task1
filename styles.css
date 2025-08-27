@@ -12,12 +12,24 @@ body {
   display: flex;
   gap: 20px;
   background: #444;
+  justify-content: center;
   padding: 10px;
 }
 .navbar li {
   display: inline-block;
 }
 
+.navbar a {
+  color: #fff; 
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+.navbar a:hover,
+.navbar a:focus {
+  background: #666; 
+  border-radius: 4px;
+}
 
 .banner {
   position: relative;
@@ -27,6 +39,8 @@ body {
 
 .products {
   display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 10px;
 }
 .card {
@@ -46,18 +60,43 @@ body {
 
 
 footer {
-  position: absolute;
+  position: relative;
   bottom: 0;
   width: 100%;
   background: #222;
   color: white;
   text-align: center;
   padding: 10px;
+  margin-top: 20px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   
+  margin: 30px auto;
+  max-width: 320px;
 }
 
 
 input, textarea {
   display: block;
-  margin: 10px 0;
+  width: 100%;
+  max-width: 300px;
+  margin: 10px auto;
   padding: 8px;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #0056b3;
 }
