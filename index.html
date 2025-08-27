@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <title>Welcome</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <h1>My Website</h1>
-  <h1>Products</h1>
-
+  <header >
+    <h1>My Website</h1>
   <nav class="navbar">
     <ul>
       <li><a href="#">Home</a></li>
@@ -18,12 +17,11 @@
       <li><a href="#">Login</a></li>
     </ul>
   </nav>
-
-
-
+  </header>
+  <main><h1>Our Products</h1>
   <section class="products">
     <div class="card">
-      <img src="assets/shoes.png" />
+      <img src="assets/shoes.jpg"/>
       <p>Shoes</p>
     </div>
     <div class="card">
@@ -33,11 +31,11 @@
   </section>
 
   <form id="contactForm">
-    <input type="text" name="name" placeholder="Name">
-    <input type="email" name="email" placeholder="Email">
+    <input type="text" name="name" placeholder="Name" required>
+    <input type="email" name="email" placeholder="Email" required>
     <textarea name="message" placeholder="Message"></textarea>
     <button type="submit">Submit</button>
-  </form>
+  </form></main>
 
   <footer>
     <p>© 2025 MyWebsite</p>

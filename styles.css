@@ -11,7 +11,7 @@ body {
   list-style: none;
   display: flex;
   gap: 20px;
-  background: #444;
+  background: #12c8d9;
   padding: 10px;
 }
 .navbar li {
@@ -27,17 +27,21 @@ body {
 
 .products {
   display: flex;
+  align-items: center;
+  justify-content: center;
   gap: 10px;
 }
 .card {
+  
   border: 1px solid #ccc;
   padding: 10px;
-  max-height: 10rem;
+  height: max-content;
+  border-radius: 4%;
 }
 
 
 .products .card img {
-  width: 120px;
+  width: 100px;
   height: auto;
   display: block;
   margin: 0 auto 10px auto;
@@ -46,7 +50,8 @@ body {
 
 
 footer {
-  position: absolute;
+  display :flex;
+  flex-direction: column;
   bottom: 0;
   width: 100%;
   background: #222;
@@ -60,4 +65,12 @@ input, textarea {
   display: block;
   margin: 10px 0;
   padding: 8px;
+}
+
+#contactForm :hover{
+  border-color: #3498db;
+}
+#contactForm textarea:hover{
+  border-color: #3498db;
+  box-shadow: 0 0 10px rgba(52, 152, 219, 0.6);
 }
