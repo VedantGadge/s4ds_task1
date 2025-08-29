@@ -11,7 +11,7 @@ body {
   list-style: none;
   display: flex;
   gap: 20px;
-  background: #444;
+  background: beige;
   padding: 10px;
 }
 .navbar li {
@@ -25,8 +25,10 @@ body {
   color: #555; 
 }
 
+/* Product Grid */
 .products {
   display: flex;
+  justify-content: center;
   gap: 10px;
 }
 .card {
@@ -37,16 +39,17 @@ body {
 
 
 .products .card img {
-  width: 120px;
+  width: 100px;
   height: auto;
   display: block;
   margin: 0 auto 10px auto;
   border-radius: 8px;
 }
 
-
+/* Fixing footer here */
 footer {
-  position: absolute;
+  margin-top: 10px;
+  position: relative;
   bottom: 0;
   width: 100%;
   background: #222;
