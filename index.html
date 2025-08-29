@@ -1,14 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <title>My Website</title> <!--missing website title no more-->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--Meta tags for SEO-->
+  <meta name="keywords" content="Watches , Shoes , Email" />
+  <meta name="description" 
+          content="A Website for products having shoes and watches. 
+                   Cotains simple UI for messaging and contact form.
+                   White shoes and black watch available.">
+  <meta name="author" content="Vihaan Raut" />
+  
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <h1>My Website</h1>
-  <h1>Products</h1>
+  <h2>Products</h2>
 
   <nav class="navbar">
     <ul>
@@ -18,24 +27,21 @@
       <li><a href="#">Login</a></li>
     </ul>
   </nav>
-
-
-
   <section class="products">
     <div class="card">
-      <img src="assets/shoes.png" />
+      <img src="assets/shoes.jpg" alt="White shoes"/> <!--png to jpg-->
       <p>Shoes</p>
     </div>
     <div class="card">
-      <img src="assets/watch.jpg" />
+      <img src="assets/watch.jpg" alt="Royal Blue Leather Watch"/>
       <p>Watch</p>
     </div>
   </section>
 
   <form id="contactForm">
-    <input type="text" name="name" placeholder="Name">
-    <input type="email" name="email" placeholder="Email">
-    <textarea name="message" placeholder="Message"></textarea>
+    <input type="text" name="name" placeholder="Name" autofocus required> <!--autofocus for -->
+    <input type="email" name="email" placeholder="Email" autofocus required>
+    <textarea name="message" placeholder="Message" autofocus required></textarea>
     <button type="submit">Submit</button>
   </form>
 

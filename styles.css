@@ -5,17 +5,34 @@ body {
   padding: 0;
   background: #fff;
   color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
-
+h1{
+  text-align: center;
+  margin: 10px ;
+}
+h2{
+  text-align: center;
+  margin: 5px;
+}
 .navbar ul {
-  list-style: none;
   display: flex;
   gap: 20px;
+  list-style: none;
+  padding-left: 20px;
+  gap: 20px;
   background: #444;
-  padding: 10px;
+  padding: 12px;
 }
-.navbar li {
+.navbar li a {
+  color: white; /* no more blue*/
   display: inline-block;
+ 
+}
+.navbar li a:hover {
+  color:aqua;
 }
 
 
@@ -27,37 +44,61 @@ body {
 
 .products {
   display: flex;
-  gap: 10px;
+  gap: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .card {
   border: 1px solid #ccc;
-  padding: 10px;
-  max-height: 10rem;
+  padding: 10px; /*removed max-height as it was removing the watch from box*/
+  display: flex;          
+  flex-direction: column;  
+  justify-content: center; 
+  align-items: center; 
+  height: 250px;
+  width: 200px; /* fixed dimeensions for uniformity*/
+  box-sizing: border-box;
 }
 
 
 .products .card img {
   width: 120px;
-  height: auto;
-  display: block;
+  height:auto;
   margin: 0 auto 10px auto;
   border-radius: 8px;
 }
-
-
-footer {
-  position: absolute;
-  bottom: 0;
-  width: 100%;
-  background: #222;
-  color: white;
-  text-align: center;
-  padding: 10px;
-}
-
 
 input, textarea {
   display: block;
   margin: 10px 0;
   padding: 8px;
+  justify-content: center;
+}
+
+#contactForm{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  }
+
+
+footer {
+  position:relative;/* absolute to relative */
+  margin-top: auto;  /*looks better*/
+  width: 100%;
+  background: #222;
+  color: white;
+  text-align: center;   
+  padding: 10px;
+}
+
+
+@media (max-width:500px){
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
 }
