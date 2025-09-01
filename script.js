@@ -1,6 +1,19 @@
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault()
 
-document.getElementById("contactForm").addEventListener("submit", (e) => {
-    
-  alert("Form submitted!");
-});
+  const name = document.getElementById("name").value
+  const email = document.getElementById("email").value
+  const message = document.getElementById("message").value
 
+  if (name === "" || email === "" || message === "") {
+    alert("All fields are required")
+    return
+  }
+
+  if (!email.includes("@")) {
+    alert("Enter a valid email")
+    return
+  }
+
+  alert("Form submitted!")
+})
