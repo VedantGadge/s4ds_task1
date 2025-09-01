@@ -1,4 +1,6 @@
-
+*{
+  box-sizing: border-box;
+}
 body {
   font-family: Arial, sans-serif;
   margin: 0;
@@ -7,32 +9,37 @@ body {
   color: #333;
 }
 
+h1, h2{
+  text-align: center;
+}
+
 .navbar ul {
   list-style: none;
   display: flex;
-  gap: 20px;
-  background: #444;
+  background: #2c2c2c;
   padding: 10px;
+  justify-content: space-around;
 }
 .navbar li {
   display: inline-block;
 }
-
-
-.banner {
-  position: relative;
-  text-align: center;
-  color: #555; 
+a{
+  color: white;
+  text-decoration: none;
 }
 
 .products {
   display: flex;
-  gap: 10px;
+  justify-content: space-evenly;
+
 }
 .card {
   border: 1px solid #ccc;
   padding: 10px;
-  max-height: 10rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
 }
 
 
@@ -40,7 +47,6 @@ body {
   width: 120px;
   height: auto;
   display: block;
-  margin: 0 auto 10px auto;
   border-radius: 8px;
 }
 
@@ -49,15 +55,24 @@ footer {
   position: absolute;
   bottom: 0;
   width: 100%;
-  background: #222;
+  background: #2c2c2c;
   color: white;
   text-align: center;
   padding: 10px;
 }
 
 
-input, textarea {
+input, textarea, button {
   display: block;
-  margin: 10px 0;
+  margin: 10px;
   padding: 8px;
+}
+button{
+  padding: 6px 10px;
+}
+
+.name-i:focus, .email-i:focus, .message-i:focus{
+  outline: none;
+  border: 0.1rem solid blue;
+  border-radius: 5px;
 }
