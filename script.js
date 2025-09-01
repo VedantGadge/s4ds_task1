@@ -1,6 +1,15 @@
+const nameInput = document.getElementById("name");
+const form = document.getElementById("contactForm");
+const emailInput = document.getElementById("email");
 
-document.getElementById("contactForm").addEventListener("submit", (e) => {
-    
-  alert("Form submitted!");
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  if (nameInput.value)
+    if (nameInput.value == "" || emailInput.value == "") {
+      alert("Please enter a name and email id");
+      return;
+    }
+
+  form.submit();
 });
-

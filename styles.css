@@ -1,10 +1,17 @@
-
 body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
   background: #fff;
   color: #333;
+  display: grid;
+  grid-template-columns: 1fr;
+  height: 100vh;
+}
+
+h1,
+h2 {
+  text-align: center;
 }
 
 .navbar ul {
@@ -12,29 +19,55 @@ body {
   display: flex;
   gap: 20px;
   background: #444;
-  padding: 10px;
+  padding: 12px;
 }
 .navbar li {
   display: inline-block;
 }
 
+a {
+  padding: 8px 10px;
+  border-radius: 100px;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.1s;
+}
+
+a:hover {
+  background-color: #5c7cfa;
+}
+
+a:active {
+  border: 0.5px solid #364fc7;
+}
 
 .banner {
   position: relative;
   text-align: center;
-  color: #555; 
+  color: #555;
 }
 
 .products {
   display: flex;
   gap: 10px;
+
+  align-items: center;
+  justify-content: center;
 }
+
+.section-form {
+  padding-top: 3.2rem;
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
 .card {
   border: 1px solid #ccc;
   padding: 10px;
   max-height: 10rem;
 }
-
 
 .products .card img {
   width: 120px;
@@ -44,10 +77,10 @@ body {
   border-radius: 8px;
 }
 
-
 footer {
-  position: absolute;
-  bottom: 0;
+  margin-top: 3.6rem;
+  grid-row: 3;
+  align-self: flex-end;
   width: 100%;
   background: #222;
   color: white;
@@ -55,9 +88,56 @@ footer {
   padding: 10px;
 }
 
-
-input, textarea {
+input,
+textarea {
   display: block;
   margin: 10px 0;
   padding: 8px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+}
+
+/**************************/
+/* BELOW 704px (Smaller tablets) */
+/**************************/
+
+@media (max-width: 44em) {
+  html {
+    font-size: 90%;
+  }
+
+  .products {
+    flex-direction: column;
+  }
+
+  .products .card img {
+    width: 80px;
+  }
+}
+
+/**************************/
+/* BELOW 544px (Phones) */
+/**************************/
+
+@media (max-width: 34em) {
+  html {
+    font-size: 80%;
+  }
+
+  footer {
+    padding: 3px;
+  }
+  .section-form {
+    padding-top: 2.4rem;
+  }
+
+  input,
+  textarea {
+    display: block;
+    margin: 5px 0;
+    padding: 3px;
+  }
 }

@@ -1,48 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Buy stylish shoes and watches at My Website. Quality products with great offers."
+    />
+    .
+    <link rel="stylesheet" href="styles.css" />
 
-  <h1>My Website</h1>
-  <h1>Products</h1>
+    <title>My Website</title>
+  </head>
+  <body>
+    <main>
+      <h1>My Website</h1>
+      <h2>Products</h2>
 
-  <nav class="navbar">
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
-      <li><a href="#">Login</a></li>
-    </ul>
-  </nav>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Login</a></li>
+        </ul>
+      </nav>
 
+      <section class="products">
+        <div class="card">
+          <img src="assets/shoes.jpg" alt="shoes image " />
+          <p>Shoes</p>
+        </div>
+        <div class="card">
+          <img src="assets/watch.jpg" alt="watch image" />
+          <p>Watch</p>
+        </div>
+      </section>
 
+      <section class="section-form">
+        <form id="contactForm">
+          <input type="text" name="name" placeholder="Name" id="name" />
+          <input type="email" name="email" placeholder="Email" id="email" />
+          <textarea name="message" placeholder="Message"></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>© 2025 MyWebsite</p>
+    </footer>
 
-  <section class="products">
-    <div class="card">
-      <img src="assets/shoes.png" />
-      <p>Shoes</p>
-    </div>
-    <div class="card">
-      <img src="assets/watch.jpg" />
-      <p>Watch</p>
-    </div>
-  </section>
-
-  <form id="contactForm">
-    <input type="text" name="name" placeholder="Name">
-    <input type="email" name="email" placeholder="Email">
-    <textarea name="message" placeholder="Message"></textarea>
-    <button type="submit">Submit</button>
-  </form>
-
-  <footer>
-    <p>© 2025 MyWebsite</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
