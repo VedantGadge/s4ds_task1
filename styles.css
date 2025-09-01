@@ -95,6 +95,11 @@ textarea {
   padding: 8px;
 }
 
+input:focus,
+textarea:focus {
+  outline: none;
+}
+
 /**************************/
 /* BELOW 704px (Smaller tablets) */
 /**************************/
