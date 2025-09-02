@@ -32,7 +32,7 @@ body {
 .card {
   border: 1px solid #ccc;
   padding: 10px;
-  max-height: 10rem;
+  
 }
 
 
@@ -46,13 +46,14 @@ body {
 
 
 footer {
-  position: absolute;
+  
   bottom: 0;
   width: 100%;
   background: #222;
   color: white;
   text-align: center;
   padding: 10px;
+  
 }
 
 
