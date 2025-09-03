@@ -7,9 +7,6 @@
 </head>
 <body>
 
-  <h1>My Website</h1>
-  <h1>Products</h1>
-
   <nav class="navbar">
     <ul>
       <li><a href="#">Home</a></li>
@@ -19,28 +16,41 @@
     </ul>
   </nav>
 
-
+  <h1>My Website</h1>
+  <h1 class="h1_heading">Products</h1>
 
   <section class="products">
-    <div class="card">
-      <img src="assets/shoes.png" />
-      <p>Shoes</p>
+    <div class="product">
+      <div class="card">
+        <img src="assets/shoes.jpg" alt="Shoes"/>
+      </div>
+      <p class="product-label">Shoes</p>
     </div>
-    <div class="card">
-      <img src="assets/watch.jpg" />
-      <p>Watch</p>
+    <div class="product">
+      <div class="card">
+        <img src="assets/watch.jpg" alt="Watch"/>
+      </div>
+      <p class="product-label">Watch</p>
     </div>
   </section>
 
-  <form id="contactForm">
-    <input type="text" name="name" placeholder="Name">
-    <input type="email" name="email" placeholder="Email">
-    <textarea name="message" placeholder="Message"></textarea>
-    <button type="submit">Submit</button>
-  </form>
+  
 
   <footer>
-    <p>© 2025 MyWebsite</p>
+    <div class="footer">
+      <div class = "form">
+        <form id="contactForm">
+          <input type="text" name="name" placeholder="Name">
+          <input type="email" name="email" placeholder="Email">
+          <textarea name="message" placeholder="Message"></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <div>
+        <p>© 2025 MyWebsite</p>
+      </div>
+    </div>
+    
   </footer>
 
   <script src="script.js"></script>
