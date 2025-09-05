@@ -1,8 +1,11 @@
-
+body, html {
+  height: 100%;
+  margin: 0;
+}
 body {
   font-family: Arial, sans-serif;
   margin: 0;
-  padding: 0;
+  padding: 0 0 20px 0;
   background: #fff;
   color: #333;
 }
@@ -10,15 +13,24 @@ body {
 .navbar ul {
   list-style: none;
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
-  background: #444;
+  background: #abe8f7;
+  text-decoration: none;
   padding: 10px;
 }
 .navbar li {
   display: inline-block;
 }
+.navbar a {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
 
-
+.main{
+  flex: 1;
+}
 .banner {
   position: relative;
   text-align: center;
@@ -26,8 +38,19 @@ body {
 }
 
 .products {
+
   display: flex;
+  
+  flex-wrap: wrap;
+  padding: 1rem;
   gap: 10px;
+}
+@media (max-width: 600px) {
+  .products {
+    flex-direction: column;
+    align-items: center;;
+  }
+  
 }
 .card {
   border: 1px solid #ccc;
@@ -38,7 +61,7 @@ body {
 
 .products .card img {
   width: 120px;
-  height: auto;
+  height: 120px;
   display: block;
   margin: 0 auto 10px auto;
   border-radius: 8px;
@@ -46,8 +69,8 @@ body {
 
 
 footer {
-  position: absolute;
-  bottom: 0;
+bottom:0;
+position:relative;
   width: 100%;
   background: #222;
   color: white;
@@ -60,4 +83,13 @@ input, textarea {
   display: block;
   margin: 10px 0;
   padding: 8px;
+  border : 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus  {
+  border-color: #007BFF;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
 }

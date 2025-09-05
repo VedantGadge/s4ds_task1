@@ -3,13 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description" content="My Website -Explore our products like shoes, watches, and more. Contact us for details.">
+  <title>My Website</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <h1>My Website</h1>
-  <h1>Products</h1>
-
+ <h2>Products</h2>
+  
+<div class="main">
+ 
   <nav class="navbar">
     <ul>
       <li><a href="#">Home</a></li>
@@ -23,22 +27,22 @@
 
   <section class="products">
     <div class="card">
-      <img src="assets/shoes.png" />
+      <img src="assets/shoes.jpg" alt="Shoes" />
       <p>Shoes</p>
     </div>
     <div class="card">
-      <img src="assets/watch.jpg" />
+      <img src="assets/watch.jpg" alt="Watch" />
       <p>Watch</p>
     </div>
   </section>
 
   <form id="contactForm">
-    <input type="text" name="name" placeholder="Name">
-    <input type="email" name="email" placeholder="Email">
-    <textarea name="message" placeholder="Message"></textarea>
+    <input type="text" id="name" name="name" placeholder="Name">
+    <input type="email" id="email" name="email" placeholder="Email">
+    <textarea name="message" id="message" placeholder="Message"></textarea>
     <button type="submit">Submit</button>
   </form>
-
+</div>
   <footer>
     <p>© 2025 MyWebsite</p>
   </footer>
